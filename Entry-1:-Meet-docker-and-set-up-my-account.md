@@ -18,4 +18,4 @@ Seems like I got some error:
 ![image](https://github.com/user-attachments/assets/ed09251d-c02a-4aed-a900-e8e2144cad9a)
 I ignored that and tried to [this link](http://localhost:8787/). I put the username: RStudio with the password: changeit inside, and the interface shows up like this: 
 ![image](https://github.com/user-attachments/assets/80f60b8a-3431-422e-9a6b-d978c570a120)
-
+Also, I checked my docker and I can now see all the course images. (WOO-HOO!)
