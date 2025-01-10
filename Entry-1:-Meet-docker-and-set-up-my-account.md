@@ -9,4 +9,13 @@ I tried to open docker desktop, which was installed few minutes ago, but no resp
 Then, I went to my windows terminal and do the following command:
 ```
 docker pull risserlin/bcb420-base-image
+docker run -e PASSWORD=changeit --rm ^
+-v %cd%:/home/rstudio/projects ^
+-p 8787:8787 ^
+risserlin/bcb420-base-image:winter2025
 ```
+Seems like I got some error:
+![image](https://github.com/user-attachments/assets/ed09251d-c02a-4aed-a900-e8e2144cad9a)
+I ignored that and tried to [this link](http://localhost:8787/). I put the username: RStudio with the password: changeit inside, and the interface shows up like this: 
+![image](https://github.com/user-attachments/assets/80f60b8a-3431-422e-9a6b-d978c570a120)
+
