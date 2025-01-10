@@ -6,3 +6,7 @@ I went to [this link](https://docs.docker.com/get-started/get-docker/?_gl=1*rmeg
 
 I tried to open docker desktop, which was installed few minutes ago, but no response. Seems like an error occurred. I found that it is because I hadn't add myself to the docker-user group. The problem was fixed by re-logging windows. 
 
+Then, I went to my windows terminal and do the following command:
+```
+docker pull risserlin/bcb420-base-image
+```
