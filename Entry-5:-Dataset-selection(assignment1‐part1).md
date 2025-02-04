@@ -66,3 +66,5 @@ Paper: https://pubmed.ncbi.nlm.nih.gov/27923061/
 ❌ Rejected because the dataset contains Rattus norvegicus and Mus musculus, not only Homo sapiens.
 
 I think I have already gotten the satisfying database and there is no need to search for senile dementia.
+
+I'm going to do some coding and work with dataset 3 form now on.
