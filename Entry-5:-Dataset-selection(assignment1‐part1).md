@@ -19,7 +19,7 @@ The first prompt I enter was:
 leukoderma AND "Homo sapiens"[Organism] AND "RNA-Seq" 
 ```
 There are 5 resulting datasets. I am going to look into them to check if it satisfies the criteria one by one.
-# Dataset 1: [GSE230661](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE230661)
+## Dataset 1: [GSE230661](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE230661)
 Paper: https://pubmed.ncbi.nlm.nih.gov/37228396/
 * Is about leukoderma; ❌ (The study focuses on immune-related skin conditions, but not explicitly on vitiligo or leukoderma.)
 * with good coverage;✅ (Uses RNA-Seq, likely providing comprehensive transcriptomic data.)
@@ -30,11 +30,11 @@ Paper: https://pubmed.ncbi.nlm.nih.gov/37228396/
 * mapped to unique human gene identifiers.
 ❌ Rejected because this not exactly focus on leukoderma.
 
-# Dataset 2: [GSE188603](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE188603)
+## Dataset 2: [GSE188603](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE188603)
 Paper: N/A
 ❓ Although it is a very good database talking about gene difference between healthy people and leukoderma patients, no article is related to the dataset. If there is no better database, I'll use this one.
 
-# Dataset 3: [GSE150954](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150954)
+## Dataset 3: [GSE150954](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150954)
 Paper: https://pubmed.ncbi.nlm.nih.gov/32800877/
 * Is about leukoderma: ✅ (The study focuses on vitiligo, which is a type of leukoderma.)
 * With good coverage: ✅ (Uses RNA-Seq, ensuring a comprehensive transcriptomic profile.)
@@ -47,11 +47,11 @@ This database looks interesting. To further check the validation, I downloaded i
 ✅ I decide to use this dataset. 
 But I also want to see the other two datasets' performance...
 
-# Dataset 4: [GSE129921](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE129921)
+## Dataset 4: [GSE129921](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE129921)
 Paper: N/A
 ❌ Rejected because no paper related.
 
-# Dataset 5:
+## Dataset 5:
 Paper: https://pubmed.ncbi.nlm.nih.gov/27923061/
 ❌ Rejected because the dataset contains Rattus norvegicus and Mus musculus, not only Homo sapiens.
 
