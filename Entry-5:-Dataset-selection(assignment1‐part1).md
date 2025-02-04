@@ -1,13 +1,15 @@
-Time used: 3 hours 
+Time used: 3 hours (13:00-14:00 Jan 31) (15:00-17:00 Feb 4)
+
+Topic: leukoderma(vitiligo)
 
 Final dataset selected: [GSE188603](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE188603)
-
 
 ***
 
 My research interests include leukoderma(vitiligo) and senile dementia, and I am trying to analyze datasets related to these conditions.
 
 The goal is to find a RNAseq dataset in GEO with the following requirements:
+
 * with good coverage;
 * not much older than ten years (quality!);
 * with sufficient numbers of replicates;
@@ -21,6 +23,7 @@ leukoderma AND "Homo sapiens"[Organism] AND "RNA-Seq"
 There are 5 resulting datasets. I am going to look into them to check if it satisfies the criteria one by one.
 ## Dataset 1: [GSE230661](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE230661)
 Paper: https://pubmed.ncbi.nlm.nih.gov/37228396/
+
 * Is about leukoderma; ❌ (The study focuses on immune-related skin conditions, but not explicitly on vitiligo or leukoderma.)
 * with good coverage;✅ (Uses RNA-Seq, likely providing comprehensive transcriptomic data.)
 * not much older than ten years (quality!);✅ (Published in 2023, well within the timeframe.)
@@ -28,10 +31,12 @@ Paper: https://pubmed.ncbi.nlm.nih.gov/37228396/
 * collected under interesting conditions;❓ (Related to immune responses and inflammatory skin diseases, which may provide insights relevant to leukoderma.)
 * Contains at least 2 classes, or conditions to enable differential expression calculation;✅ (Likely includes affected vs. control samples)
 * mapped to unique human gene identifiers.
+
 ❌ Rejected because this not exactly focus on leukoderma.
 
 ## Dataset 2: [GSE188603](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE188603)
 Paper: N/A
+
 ❓ Although it is a very good database talking about gene difference between healthy people and leukoderma patients, no article is related to the dataset. If there is no better database, I'll use this one.
 
 ## Dataset 3: [GSE150954](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150954)
@@ -43,15 +48,21 @@ Paper: https://pubmed.ncbi.nlm.nih.gov/32800877/
 * Collected under interesting conditions: ✅ (Studies immune-related gene expression changes in vitiligo, a relevant biological condition.)
 * Contains at least 2 classes, or conditions: ✅ (Vitiligo vs. control samples, enabling differential expression analysis.)
 * Mapped to unique human gene identifiers: ✅ (Likely uses Ensembl/Entrez identifiers; needs verification in dataset files.)
+
 This database looks interesting. To further check the validation, I downloaded its Raw counts matrix to check how many data are inside and whether it has a unique identifier or not. The first column contains GeneID, which appears to be Entrez Gene IDs, a standard and unique human gene identifier system.
+
 ✅ I decide to use this dataset. 
+
 But I also want to see the other two datasets' performance...
 
 ## Dataset 4: [GSE129921](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE129921)
 Paper: N/A
+
 ❌ Rejected because no paper related.
 
-## Dataset 5:
+## Dataset 5: [GSE75698](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE75698)
 Paper: https://pubmed.ncbi.nlm.nih.gov/27923061/
+
 ❌ Rejected because the dataset contains Rattus norvegicus and Mus musculus, not only Homo sapiens.
 
+I think I have already gotten the satisfying database and there is no need to search for senile dementia.
