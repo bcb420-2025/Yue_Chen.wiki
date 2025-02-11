@@ -68,4 +68,4 @@ There are actually 633 outliers detected.
 genes_with_outliers <- rowSums(outliers) > 0
 ad_data_filtered <- ad_data[!genes_with_outliers, ]
 ```
-Outliers are removed,
+Outliers are removed.
