@@ -1,4 +1,4 @@
-Time used: 3 hours (13:00-14:00 Jan 31) (15:00-17:00 Feb 4)
+Time used: 4 hours (13:00-14:00 Jan 31) (15:00-17:00 Feb 4) (12:00-13:00 Feb 10)
 
 Topic: leukoderma(vitiligo)
 
