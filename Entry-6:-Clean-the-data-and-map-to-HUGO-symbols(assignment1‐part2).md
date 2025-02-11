@@ -62,4 +62,10 @@ No outlier was detected.
 
 ![image](https://github.com/user-attachments/assets/3c82f71f-c641-455e-9fe0-63c326088734)
 
-
+Updated 11 Feb:
+There are actually 633 outliers detected.
+```
+genes_with_outliers <- rowSums(outliers) > 0
+ad_data_filtered <- ad_data[!genes_with_outliers, ]
+```
+Outliers are removed,
