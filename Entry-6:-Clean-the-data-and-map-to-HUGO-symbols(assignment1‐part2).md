@@ -1,7 +1,5 @@
 Time used = 3 hours (20:00-23:00 Feb 20)
 
-***
-
 Dataset = [GSE173955](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE173955)
 
 Name of the paper = [MUTYH Actively Contributes to Microglial Activation and Impaired Neurogenesis in the Pathogenesis of Alzheimer's Disease](https://pmc.ncbi.nlm.nih.gov/articles/PMC8714343/)
