@@ -1,8 +1,8 @@
 Time used: 4 hours (13:00-14:00 Jan 31) (15:00-17:00 Feb 4) (12:00-13:00 Feb 10)
 
-Topic: leukoderma(vitiligo)
+Topic: Alzheimer’s disease
 
-Final dataset selected: [GSE150954](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150954)
+Final dataset selected: [GSE173955](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE173955)
 
 ***
 
