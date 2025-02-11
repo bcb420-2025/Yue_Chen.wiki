@@ -68,3 +68,26 @@ Paper: https://pubmed.ncbi.nlm.nih.gov/27923061/
 I think I have already gotten the satisfying database and there is no need to search for senile dementia.
 
 I'm going to do some coding and work with dataset 3 form now on.
+
+***
+Update Feb 20: After reading the entire article and dig into the dataset, I found that this experiment didn't do analysis on mutation, but only focus on the level of expression. This may because study on vitiligo is still very immature. I change my mind to find some more Well-studied and more related to my daily life. Thus, I decide to change the topic to Alzheimer’s Disease.
+
+I need to find a new dataset...
+
+Since my first attempt with vitiligo was unsuccessful, I shifted my focus to Alzheimer’s disease (AD), a neurodegenerative disorder characterized by progressive memory loss and cognitive decline. I wanted to analyze gene expression changes in AD brains compared to healthy controls.
+
+- I again used NCBI GEO to find relevant datasets.
+
+- I searched using: Alzheimer AND "Homo sapiens"[Organism] AND "RNA-Seq" 
+
+I found several datasets but focused on GSE173955, which had the following advantages:
+
+- Has paper related: https://pubmed.ncbi.nlm.nih.gov/34970419/
+
+- Human hippocampus tissue samples (a key brain region affected by AD).
+
+- RNA-Seq-based expression profiling.
+
+- Published recently (2021), ensuring quality and up-to-date sequencing technology.
+
+- Multiple control and AD samples, making it suitable for differential expression analysis.
