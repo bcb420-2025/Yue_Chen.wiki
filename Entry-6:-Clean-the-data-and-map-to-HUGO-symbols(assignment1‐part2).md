@@ -70,5 +70,3 @@ ad_data_filtered <- ad_data[!genes_with_outliers, ]
 ```
 Outliers are removed.
 
-Updated 11 Feb:
-I reviewed the code and triple checked it. No outliers this time. The 633 outliers may be a bug.
