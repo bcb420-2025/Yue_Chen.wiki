@@ -2,8 +2,12 @@
 The goal of Assignment 3 was to perform a non-thresholded gene set enrichment analysis (GSEA) based on my ranked gene list from Assignment 2 (GSE173955), followed by visualization in Cytoscape and interpretation of pathway-level biological relevance.
 
 # 1. GSEA using Ranked Genes
-I used the GSEA desktop application (version 4.3.2) and the Human_GOBP_AllPathways_noPFOCR_no_GO_iea_March_01_2025_symbol.gmt gene set from the Bader Lab. My input was a .rnk file that included logFC-sorted genes from my DE results between AD and control brain samples.
+In Assignment 2, I did ORA with p < 0.05 as a threshold, but only got 36 enriched pathways. This time I used GSEA software to analyze my ranked gene list without any threshold. This gave me a more complete picture of the biological changes between AD and control samples.
+
+I used the GSEA desktop application (version 4.3.2) and the Human_GOBP_AllPathways_noPFOCR_no_GO_iea_March_01_2025_symbol.gmt gene set from the Bader Lab. My input was a .rnk file from my A2 results between AD and control brain samples.
 ![image](https://github.com/user-attachments/assets/03494027-a719-4247-b728-40ef8a88db23)
+
+At first, I made some mistakes with the ranking file, and the software crashed. But after checking the format and making sure there was no NA value, it finally worked. I figured out I used .csv file instead of .rnk file, thus cause mistake.
 
 GSEA Parameters were set as:
 - Permutations: 1000 — for stable NES and FDR scores
@@ -34,6 +38,12 @@ Files imported:
 - gsea_report_for_na_pos.xls
 - gsea_report_for_na_neg.xls
 - Ranked gene list
+
+Thresholds I used:
+
+- FDR q-value: 0.05
+
+- Similarity: 0.375
 ![image](https://github.com/user-attachments/assets/74b4e1b6-8915-4e5e-beea-3d334f78c7f4)
 ![image](https://github.com/user-attachments/assets/093cbae8-284c-4104-a185-25b306835968)
 ![raw_network](https://github.com/user-attachments/assets/41cc2b94-c73e-4ab9-a38b-1cb484b0e197)
