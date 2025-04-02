@@ -1,0 +1,44 @@
+# Project Goal
+The goal of Assignment 3 was to perform a non-thresholded gene set enrichment analysis (GSEA) based on my ranked gene list from Assignment 2 (GSE173955), followed by visualization in Cytoscape and interpretation of pathway-level biological relevance.
+
+# 1. GSEA using Ranked Genes
+I used the GSEA desktop application (version 4.3.2) and the Human_GOBP_AllPathways_noPFOCR_no_GO_iea_March_01_2025_symbol.gmt gene set from the Bader Lab. My input was a .rnk file that included logFC-sorted genes from my DE results between AD and control brain samples.
+![image](https://github.com/user-attachments/assets/03494027-a719-4247-b728-40ef8a88db23)
+
+GSEA Parameters were set as:
+- Permutations: 1000 — for stable NES and FDR scores
+- Collapse: No_Collapse — gene symbols were used directly
+- Enrichment statistic: Weighted — emphasizes strongly ranked genes
+- Max/Min size: 200 / 15 — to filter overly large or tiny pathways
+
+Organism: Human (Homo sapiens)
+
+GSEA does not require setting a threshold for significance. This method lets us see broader biological trends that are not limited to the top few genes. It reflects how multiple small changes can cooperate in a pathway.
+
+![image](https://github.com/user-attachments/assets/f96f81a3-2fa9-4460-90b8-9d7345c03ce9)
+
+Example output:
+
+![image](https://github.com/user-attachments/assets/48adc0da-f539-45e3-aba6-57760dd51cff)
+
+These are top pos and top neg:
+
+![image](https://github.com/user-attachments/assets/b16f2c97-7013-499b-a5da-e1e7b25277bc)
+
+![image](https://github.com/user-attachments/assets/c91b1b0f-1ae5-417d-b191-7836e1a9decd)
+
+# 2. Cytoscape Visualization
+
+Files imported:
+
+- gsea_report_for_na_pos.xls
+- gsea_report_for_na_neg.xls
+- Ranked gene list
+![image](https://github.com/user-attachments/assets/74b4e1b6-8915-4e5e-beea-3d334f78c7f4)
+![image](https://github.com/user-attachments/assets/093cbae8-284c-4104-a185-25b306835968)
+![raw_network](https://github.com/user-attachments/assets/41cc2b94-c73e-4ab9-a38b-1cb484b0e197)
+![image](https://github.com/user-attachments/assets/84eedce4-c23b-4ca3-a919-07b969ce9ae2)
+![image](https://github.com/user-attachments/assets/a5c6361f-883c-4da1-ab15-02d6b16aca6b)
+![image](https://github.com/user-attachments/assets/494b4a2e-d595-4dc5-ba66-f2d531d15ad2)
+![image](https://github.com/user-attachments/assets/91bd312c-65d7-4580-9c6b-446db89ee6a0)
+![annotate](https://github.com/user-attachments/assets/8e90d668-c326-4ecc-a339-704022c6eee7)
