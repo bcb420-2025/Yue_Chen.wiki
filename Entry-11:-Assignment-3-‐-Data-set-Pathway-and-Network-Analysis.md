@@ -67,3 +67,15 @@ I got 299 nodes and 1166 edges:
 
 Then I used AutoAnnotate to group similar pathways. I tried to change font size, layout, and to remove overlapping node labels to make it clearer.
 ![annotate](https://github.com/user-attachments/assets/8e90d668-c326-4ecc-a339-704022c6eee7)
+
+3. Interpretation + post analysis
+Some main themes that appeared in my analysis are: Vesicle-mediated transport, Endoplasmic reticulum stress, Pyruvate metabolism, and Chromatin modification. I decided to focuse on the pathway “Negative Regulation of Intracellular Protein Transport”, which included ERLEC1, OS9, and NFKBIA. These genes are involved in stress responses and protein clearance, which are very important in AD.
+
+I chose to find and analyze some transcription factors in the pathway.
+
+By checking some articles, I learned there are following TFs:
+- NF-κB and NFKBIA: Discusses how NF-κB is activated by stress and inflammation and its downstream targets like NFKBIA. (https://doi.org/10.1038/sigtrans.2017.23)
+- XBP1 and ATF6: A review article explains how ER stress contributes to Alzheimer’s disease by disrupting proteostasis. It highlights XBP1 and ATF6 as two major transcription factors activated by the Unfolded Protein Response (UPR). (https://doi.org/10.1111/jnc.15293)
+- TFEB and Lysosomal Pathways: This study shows that activating TFEB, a master regulator of autophagy and lysosomal genes, helps clear tau protein aggregates in mouse brains. (https://doi.org/10.1038/ncomms8159)
+
+
