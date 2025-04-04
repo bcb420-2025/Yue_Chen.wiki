@@ -10,10 +10,10 @@ I used the GSEA desktop application (version 4.3.2) and the Human_GOBP_AllPathwa
 At first, I made some mistakes with the ranking file, and the software crashed. But after checking the format and making sure there was no NA value, it finally worked. I figured out I used .csv file instead of .rnk file, thus cause mistake.
 
 GSEA Parameters were set as:
-- Permutations: 1000 — for stable NES and FDR scores
-- Collapse: No_Collapse — gene symbols were used directly
-- Enrichment statistic: Weighted — emphasizes strongly ranked genes
-- Max/Min size: 200 / 15 — to filter overly large or tiny pathways
+- Permutations: 1000, for stable NES and FDR scores
+- Collapse: No_Collapse, gene symbols were used directly
+- Enrichment statistic: Weighted, emphasizes strongly ranked genes
+- Max/Min size: 200 / 15, to filter overly large or tiny pathways
 
 Organism: Human (Homo sapiens)
 
@@ -46,9 +46,24 @@ Thresholds I used:
 - Similarity: 0.375
 ![image](https://github.com/user-attachments/assets/74b4e1b6-8915-4e5e-beea-3d334f78c7f4)
 ![image](https://github.com/user-attachments/assets/093cbae8-284c-4104-a185-25b306835968)
-![raw_network](https://github.com/user-attachments/assets/41cc2b94-c73e-4ab9-a38b-1cb484b0e197)
+
+Raw network:
+![raw_network](https://github.com/user-attachments/assets/41cc2b94-c73e-4ab9-a38b-1cb484b0e197)\
+
+I tried to modify the p-value cutoff to 0.05, q-value cutoff to 0.001 
+
 ![image](https://github.com/user-attachments/assets/84eedce4-c23b-4ca3-a919-07b969ce9ae2)
+
+but seems like it's too strict and causes error:
+
 ![image](https://github.com/user-attachments/assets/a5c6361f-883c-4da1-ab15-02d6b16aca6b)
+
+At last I decided to set the values as 0.1 and 0.01
 ![image](https://github.com/user-attachments/assets/494b4a2e-d595-4dc5-ba66-f2d531d15ad2)
+
+I got 299 nodes and 1166 edges:
+
 ![image](https://github.com/user-attachments/assets/91bd312c-65d7-4580-9c6b-446db89ee6a0)
+
+Then I used AutoAnnotate to group similar pathways. I tried to change font size, layout, and to remove overlapping node labels to make it clearer.
 ![annotate](https://github.com/user-attachments/assets/8e90d668-c326-4ecc-a339-704022c6eee7)
