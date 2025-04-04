@@ -5,3 +5,8 @@ Hi all! I'm Yue, a fourth year Bioinformatics and Computational Biology Speciali
 Here, I'll keep journals of my works which will be done through this semester.
 
 _"Look deep into nature, and then you will understand everything better."_
+
+***
+Looking Back
+
+_"Never thought a coding course could make me fall in love with both R and biology all over again — BCB420 didn't just teach me how to write scripts, it taught me how to see data as stories waiting to be told."_
